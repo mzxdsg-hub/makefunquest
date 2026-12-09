@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*keypair*.json
+credentials
+.makefun/
+node_modules/
+dist/
+.DS_Store
