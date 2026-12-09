@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "Give every daily check-in a one-tap “mint today’s streak badge” that also earns a 24-hour rescue token for a missed day, turning check-ins into collectible proof and giving users a reason to return before their streak—and badge set—breaks."
+ENTRY = "Make every check-in mint progress toward an evolving limited badge, grant a streak freeze every seven days, and let four-person squads unlock a rare animated edition only if everyone shows up all week."
 
 
 def main() -> None:
